@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-concept — Novak &amp; Gowin Concept Maps for LaTeX &amp; TikZ</title>
+  <meta name="description" content="Concept Maps (Novak & Gowin, 1984 / IHMC CmapTools) with focus questions, hierarchical concepts, propositional linking phrases, and cross-links for LaTeX and TikZ over modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-concept/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-concept/pt/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="favicon.svg" alt="modeltex-concept icon">
+        <span>ModelTeX<span class="suffix">-concept</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#quickref">Quick Reference</a>
+        <a href="#references">References</a>
+        <a href="https://github.com/xexeo/ModelTeX-concept">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page"><span class="flag flag-us"></span>EN</a>
+          <a href="pt/"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="logo.svg" alt="modeltex-concept logo"></div>
+        <div class="badges">
+          <span class="badge">In development · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">Novak &amp; Gowin (1984) · CmapTools</span>
+          <span class="badge">pdfLaTeX &amp; LuaLaTeX</span>
+        </div>
+        <h1>Novak &amp; Gowin concept maps in LaTeX &amp; TikZ</h1>
+        <p class="lead">Author structured propositional Concept Maps (Novak &amp; Gowin, 1984; IHMC CmapTools) with focus questions, hierarchical concept nodes, borderless linking phrases, and cross-links over <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-concept">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (soon)</a>
+          <a class="btn btn-secondary" href="#quickref">Quick Reference</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Planned Architecture &amp; Scope</h2>
+        <p class="sec-sub">Currently in active implementation following the ModelTeX literate programming standard (<code>modeltex-concept.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">Hierarchy</span>
+            <h3>Focus Question &amp; Concepts</h3>
+            <p>Focus-question banner, root/superordinate concepts, subordinate concepts, concrete examples, and optional domain clusters.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Propositions</span>
+            <h3>Linking Phrases &amp; Cross-Links</h3>
+            <p>Directed propositional edges carrying clean white-backed linking phrases and dashed curved cross-links bridging distinct branches.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">OMG DD 1.1</span>
+            <h3>Print-Ready Monochrome &amp; Verification</h3>
+            <p>Built on <code>modeltex-base</code> with local/global styling, pure black-and-white <code>[monochrome]</code> mode, and dual-engine tests.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Quick Reference (Planned API)</h2>
+        <p class="sec-sub">Environment: <code>\begin{conceptdiagram}[options] ... \end{conceptdiagram}</code>. Final command reference and compiled examples will be published with <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="references">
+      <div class="wrap">
+        <h2 class="sec-title">References, Standards &amp; Tools</h2>
+        <p class="sec-sub">Foundational concept mapping literature, tools, and related standards.</p>
+        <ul>
+          <li><a href="https://doi.org/10.1017/CBO9781139173469" target="_blank" rel="noopener">Novak, J. D., &amp; Gowin, D. B. (1984). Learning How to Learn. Cambridge University Press (DOI: 10.1017/CBO9781139173469)</a></li>
+          <li><a href="https://cmap.ihmc.us/" target="_blank" rel="noopener">IHMC CmapTools — Concept Mapping Software</a></li>
+          <li><a href="https://cmap.ihmc.us/docs/theory-of-concept-maps" target="_blank" rel="noopener">Novak, J. D., &amp; Cañas, A. J. (2008). The Theory Underlying Concept Maps and How to Construct and Use Them (IHMC)</a></li>
+          <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>
